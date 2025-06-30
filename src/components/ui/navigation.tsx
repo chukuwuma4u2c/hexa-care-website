@@ -27,18 +27,18 @@ const Navigation = () => {
 
   return (
     <>
-      {/* Header */}
       <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${
         isScrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-white'
       }`}>
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16">
-            {/* Logo */}
-            <Link to="/" className="flex items-center space-x-2">
-              <div className="w-8 h-8 bg-gradient-to-br from-hexacare-blue to-hexacare-purple rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">H</span>
-              </div>
-              <span className="text-xl font-bold text-hexacare-blue">Hexacare Health</span>
+            {/* Logo with actual image */}
+            <Link to="/" className="flex items-center space-x-3">
+              <img 
+                src="/lovable-uploads/c6f4fd39-0e28-47c7-8e3a-877ba94832f7.png" 
+                alt="Hexacare Health Logo" 
+                className="h-10 w-auto"
+              />
             </Link>
 
             {/* Desktop Navigation */}
@@ -111,7 +111,7 @@ const Navigation = () => {
       <div className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white border-t shadow-lg">
         <div className="flex items-center justify-around py-2">
           <a
-            href="tel:+2348012345678"
+            href="tel:+2348185555501"
             className="flex flex-col items-center space-y-1 p-2 text-hexacare-blue"
           >
             <Phone size={20} />
@@ -125,7 +125,7 @@ const Navigation = () => {
             <span className="text-xs">Find Us</span>
           </Link>
           <a
-            href="https://wa.me/2348012345678"
+            href="https://wa.me/2348185555501"
             className="flex flex-col items-center space-y-1 p-2 text-hexacare-purple"
           >
             <MessageCircle size={20} />

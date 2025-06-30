@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
-import { Heart, Stethoscope } from 'lucide-react';
+import { Heart, Stethoscope, Clock, Phone } from 'lucide-react';
 
 const HeroSection = () => {
   return (
@@ -18,17 +18,28 @@ const HeroSection = () => {
 
       <div className="container mx-auto px-4 text-center relative z-10">
         <div className="max-w-4xl mx-auto animate-fade-in-up">
+          {/* Brand Logo */}
+          <div className="mb-8">
+            <img 
+              src="/lovable-uploads/c6f4fd39-0e28-47c7-8e3a-877ba94832f7.png" 
+              alt="Hexacare Health Logo" 
+              className="h-20 w-auto mx-auto mb-4"
+            />
+          </div>
+
           {/* Main Headline */}
           <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
-            Swift, Compassionate Care in{' '}
-            <span className="text-hexacare-blue">Ajah Badore</span>
+            24-Hour Clinical & Diagnostic Services in{' '}
+            <span className="text-hexacare-blue">Badore, Ajah</span>
           </h1>
 
-          {/* Subtext */}
+          {/* Tagline */}
           <p className="text-xl md:text-2xl text-gray-600 mb-8 max-w-3xl mx-auto">
-            At Hexacare Health, we deliver{' '}
-            <span className="text-hexacare-purple font-semibold">excellent service</span>{' '}
-            — when and where you need it most.
+            <span className="text-hexacare-purple font-semibold italic">
+              "Excellent service, swiftly delivered"
+            </span>
+            <br />
+            Your trusted healthcare partner, always available when you need us most.
           </p>
 
           {/* CTA Buttons */}
@@ -41,35 +52,35 @@ const HeroSection = () => {
                 Book Appointment
               </Button>
             </Link>
-            <Link to="/contact">
+            <a href="tel:+2348185555501">
               <Button
                 size="lg"
-                variant="outline"
-                className="border-hexacare-purple text-hexacare-purple hover:bg-hexacare-purple hover:text-white px-8 py-4 text-lg font-semibold transition-all duration-300 hover:scale-105"
+                className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 text-lg font-semibold transition-all duration-300 hover:scale-105 flex items-center gap-2"
               >
-                Talk to a Doctor
+                <Phone size={20} />
+                Emergency: 08185555501
               </Button>
-            </Link>
+            </a>
           </div>
 
-          {/* Quick Info Cards */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          {/* Location & Service Cards */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
             <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-              <div className="text-hexacare-blue text-2xl mb-2">📍</div>
-              <h3 className="font-semibold text-gray-900 text-sm">Ajah Badore</h3>
-              <p className="text-gray-600 text-xs">Prime Location</p>
+              <div className="text-hexacare-blue text-2xl mb-2">🏥</div>
+              <h3 className="font-semibold text-gray-900 text-sm">Head Office</h3>
+              <p className="text-gray-600 text-xs">KC Bus Stop, Badore Road</p>
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-              <div className="text-hexacare-purple text-2xl mb-2">📞</div>
-              <h3 className="font-semibold text-gray-900 text-sm">24/7 Hotline</h3>
-              <p className="text-gray-600 text-xs">Always Available</p>
+              <div className="text-hexacare-purple text-2xl mb-2">🌍</div>
+              <h3 className="font-semibold text-gray-900 text-sm">Branch Office</h3>
+              <p className="text-gray-600 text-xs">Azkol Fuel Station, Langbasa</p>
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
-              <div className="text-hexacare-blue text-2xl mb-2">🕐</div>
-              <h3 className="font-semibold text-gray-900 text-sm">Clinic Hours</h3>
-              <p className="text-gray-600 text-xs">Mon-Sun 8AM-8PM</p>
+              <Clock className="text-hexacare-blue w-6 h-6 mx-auto mb-2" />
+              <h3 className="font-semibold text-gray-900 text-sm">Always Open</h3>
+              <p className="text-gray-600 text-xs">24 Hours Service</p>
             </div>
             
             <div className="bg-white/80 backdrop-blur-sm rounded-xl p-4 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105">
