@@ -45,20 +45,20 @@ const HeroSection = () => {
 
           {/* Main Headline */}
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 animate-fade-in-up" style={{ animationDelay: '0.2s' }}>
-            <span className="block mb-2">24-Hour Medical Excellence</span>
-            <span className="text-hexacare-blue">in Ajah, Lagos</span>
+            <span className="block mb-2">Professional Healthcare</span>
+            <span className="text-hexacare-blue">Excellence in Ajah</span>
           </h1>
 
           {/* Enhanced Tagline */}
           <div className="mb-8 animate-fade-in-up" style={{ animationDelay: '0.4s' }}>
             <p className="text-xl md:text-2xl text-gray-700 mb-4 max-w-4xl mx-auto leading-relaxed">
-              From routine checkups to emergency care, we deliver
+              Comprehensive medical services delivered with precision and care
             </p>
-            <p className="text-2xl md:text-3xl text-hexacare-purple font-bold italic mb-6">
+            <p className="text-2xl md:text-3xl text-hexacare-purple font-bold mb-6">
               "Excellent service, swiftly delivered"
             </p>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              Advanced diagnostics • Expert specialists • Compassionate care • Always available
+              Advanced diagnostics • Expert specialists • Compassionate care • 24/7 availability
             </p>
           </div>
 
