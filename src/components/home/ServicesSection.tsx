@@ -4,6 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 
 const ServicesSection = () => {
   const services = [
+
     {
       title: 'General Medicine',
       description: 'Comprehensive primary care and internal medicine services',
