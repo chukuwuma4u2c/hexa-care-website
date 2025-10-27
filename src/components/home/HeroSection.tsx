@@ -248,7 +248,7 @@ const HeroSection = () => {
                   <span className="block">
                     <span className="bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">
                       Health Scans
-                    </span>
+                    </span>  
                   </span>
                   <span className="block text-2xl lg:text-3xl font-medium text-blue-100 mt-2">
                     {medicalImages[currentImage].subtitle}
